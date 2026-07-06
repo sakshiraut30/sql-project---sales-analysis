@@ -82,6 +82,4 @@ Contains order-related information such as:
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/sakshiraut30/sql project - sales analysis.git
-
-
+git clone https://github.com/sakshiraut30/sql-project---sales-analysis
